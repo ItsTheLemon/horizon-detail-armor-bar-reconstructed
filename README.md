@@ -8,7 +8,7 @@ A port of the Fabric mod [Detail Armor Bar Reconstructed](https://modrinth.com/m
 
 **This is a 1:1 port, not a lookalike.** It is translated from the original mod's own source code, not a new mod inspired by it. The goal is that you get the same mod people play on Fabric: the same features, the same screens and the same settings. Anything that still differs is listed under [Differences from the Fabric mod](#differences-from-the-fabric-mod).
 
-![Turtle, diamond, gold and netherite, enchanted](screenshots/mixed.jpg)
+![The armor bar shows what you really wear](screenshots/armor.gif)
 
 ## Download
 
@@ -53,6 +53,9 @@ With this mod every icon on the bar is drawn as the piece it comes from. A diamo
 ## Screenshots
 
 Taken in game with this port, on Minecraft 26.4.1.
+
+![Diamond, gold and leather in one bar](screenshots/mixed.jpg)
+*Diamond, gold and leather in one bar*
 
 ![Netherite, elytra, iron and copper](screenshots/mixed2.jpg)
 *Netherite, elytra, iron and copper*
