@@ -14,6 +14,7 @@ A port of the Fabric mod [Detail Armor Bar Reconstructed](https://modrinth.com/m
 
 | Minecraft | Made for | Release | File |
 | --- | --- | --- | --- |
+| **26.4.1** | Horizon Nightly 2026-12-25 (`0342a42`) | [5.3.2-horizon.5](https://github.com/ItsTheLemon/horizon-detail-armor-bar-reconstructed/releases/tag/v5.3.2-horizon.5) | [detailabreconst-5.3.2-horizon.5.hmod](https://github.com/ItsTheLemon/horizon-detail-armor-bar-reconstructed/releases/download/v5.3.2-horizon.5/detailabreconst-5.3.2-horizon.5.hmod) |
 | **26.4.1** | Horizon Nightly 2026-12-24 (`ee172b7`) | [5.3.2-horizon.4](https://github.com/ItsTheLemon/horizon-detail-armor-bar-reconstructed/releases/tag/v5.3.2-horizon.4) | [detailabreconst-5.3.2-horizon.4.hmod](https://github.com/ItsTheLemon/horizon-detail-armor-bar-reconstructed/releases/download/v5.3.2-horizon.4/detailabreconst-5.3.2-horizon.4.hmod) |
 | **26.3** | Horizon Nightly 2026-12-20 (`c666da0`) | [5.3.2-26.3-horizon.4](https://github.com/ItsTheLemon/horizon-detail-armor-bar-reconstructed/releases/tag/v5.3.2-26.3-horizon.4) | [detailabreconst-5.3.2-26.3-horizon.4.hmod](https://github.com/ItsTheLemon/horizon-detail-armor-bar-reconstructed/releases/download/v5.3.2-26.3-horizon.4/detailabreconst-5.3.2-26.3-horizon.4.hmod) |
 

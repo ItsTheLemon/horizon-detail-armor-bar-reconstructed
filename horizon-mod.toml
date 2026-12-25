@@ -1,6 +1,6 @@
 id = "detailabreconst"
 name = "Detail Armor Bar Reconstructed"
-version = "5.3.2-horizon.4"
+version = "5.3.2-horizon.5"
 authors = ["coredex-source (original)", "RedLime (Detail Armor Bar)", "ItsTheLemon (Horizon port)"]
 license = "MIT"
 api = "0.2"
@@ -14,7 +14,7 @@ homepage = "https://github.com/ItsTheLemon/horizon-detail-armor-bar-reconstructe
 
 [native]
 game = "26.4.1"
-horizon = "ee172b7b26ebc080a62d0914363e5e3c4de68c84"
+horizon = "0342a42bd8279d6d5ba4b06ef6f3271b797f5667"
 mixins = "4b21053b491513f3991272cca1898e39889de06c"
 
 # ArmorBarMixin: Hud.extractArmor's getArmorValue() (WrapOperation -> 0) and its RETURN injection,
